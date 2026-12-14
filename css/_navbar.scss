@@ -1,7 +1,11 @@
 .navbar {
-  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+  background-color: transparent;
+  transition:
+    background-color 0.3s ease,
+    box-shadow 0.3s ease;
 
   .navbar-brand {
+    background-color: transparent;
     color: $text-color;
     font-weight: 600;
 
@@ -24,22 +28,19 @@
 }
 
 .logo-icon {
-  width: 42px;
-  height: 42px;
-  border-radius: 10px;
-  background-color: $primary;
-  color: #fff;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  border: 2px solid $primary;
+  background-color: transparent;
   display: flex;
-  align-items: center;
-  justify-content: center;
-  font-weight: 600;
-  font-size: 1rem;
-  letter-spacing: 0.5px;
-  transition: transform 0.3s ease, background-color 0.3s ease;
+  justify-content: space-between;
+  margin-right: 6px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
 
   &:hover {
     transform: scale(1.1);
-    background-color: darken($primary, 10%);
   }
 }
 

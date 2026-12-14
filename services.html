@@ -12,7 +12,14 @@
       name="description"
       content="Commercial oven, fryer, grill, and kitchen equipment repair services in Central Arkansas. Preventive maintenance for restaurants, schools, hospitals, and commercial kitchens."
     />
-
+    <link
+      href="/Users/andrewball/website nov 2026/Website/css/bootstrap.css.map"
+      rel="stylesheet"
+    />
+    <link
+      href="/Users/andrewball/website nov 2026/Website/css/bootstrap.css"
+      rel="stylesheet"
+    />
     <link
       href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
       rel="stylesheet"
@@ -23,21 +30,21 @@
     <link
       rel="apple-touch-icon"
       sizes="180x180"
-      href="favicon/apple-touch-icon.png"
+      href="favicon/logo-white.png"
     />
     <link
       rel="icon"
       type="image/png"
       sizes="32x32"
-      href="favicon/favicon-32x32.png"
+      href="favicon/logo-white.png"
     />
     <link
       rel="icon"
       type="image/png"
       sizes="16x16"
-      href="favicon/favicon-16x16.png"
+      href="favicon/logo-white.png"
     />
-    <link rel="icon" type="image/x-icon" href="favicon/favicon.ico" />
+    <link rel="icon" type="image/png" href="favicon/logo-white.png" />
     <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
     <link
       href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap"
@@ -50,7 +57,12 @@
     >
       <div class="container">
         <a class="navbar-brand d-flex align-items-center" href="index.html">
-          <div class="logo-icon bg-primary text-white fw-bold me-2">MCS</div>
+          <!-- <div class="logo-icon bg-primary text-white fw-bold me-2">MCS</div> -->
+          <img
+            class="logo-icon"
+            src="favicon/logo-white.png"
+            alt="Marks Commercial Services LLC"
+          />
           <span class="company-name fw-semibold text-dark"
             >Marks Commercial Services LLC</span
           >
@@ -87,86 +99,305 @@
       </div>
     </nav>
 
-    <!-- Services Section -->
-    <section class="services-section container my-5 py-5">
-      <div class="text-center mb-5" data-aos="fade-up">
-        <h1 class="fw-bold">Commercial Kitchen Equipment Repair Services</h1>
-        <p class="text-muted">
-          Commercial oven, fryer, grill, and kitchen equipment repair and
-          maintenance for restaurants, schools, hospitals, churches, and
-          commercial kitchens across Central Arkansas.
-        </p>
-      </div>
+    <!-- Services page introduction -->
+    <header class="services-section py-5">
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="row justify-content-center">
+          <div class="col-lg-10 text-center">
+            <h1 class="fw-bold mb-3">
+              Commercial Kitchen Repair, Maintenance &amp; Hood Cleaning
+            </h1>
 
-      <div class="row g-4">
-        <!-- Card 1 -->
-        <div class="col-md-4" data-aos="fade-right" data-aos-delay="200">
-          <div
-            class="service-card card border-0 shadow-sm h-100 text-center p-4"
-          >
-            <img
-              src="img/service1.jpg"
-              class="card-img-top rounded mb-3"
-              alt="Commercial oven and hot equipment repair in Central Arkansas"
-            />
-            <h2 class="fw-bold h5">Commercial Oven & Hot Equipment Repair</h2>
-            <p class="text-muted">
-              Fast, expert repair for commercial ovens, fryers, ranges, grills,
-              and other hot-side cooking equipment in Conway, Little Rock,
-              Benton, Bryant, Cabot, Russellville, and nearby areas.
+            <p class="lead mb-4">
+              Marks Commercial Services LLC provides hot-side equipment repair,
+              general preventive maintenance, and Vent-a-Hood cleaning for
+              commercial kitchens across Central Arkansas.
             </p>
-          </div>
-        </div>
 
-        <!-- Card 2 -->
-        <div class="col-md-4" data-aos="fade-right" data-aos-delay="100">
-          <div
-            class="service-card card border-0 shadow-sm h-100 text-center p-4"
-          >
-            <div class="sticker">Coming Soon</div>
-            <img
-              src="img/service2.jpg"
-              class="card-img-top rounded mb-3"
-              alt="Commercial refrigeration service for reach-ins and prep tables"
-            />
-            <h2 class="fw-bold h5">Commercial Refrigeration (Coming Soon)</h2>
-            <p class="text-muted">
-              Planned service for commercial reach-ins, undercounters, prep
-              tables, and small walk-in coolers to keep your cold-side equipment
-              running reliably.
+            <p class="text-muted mb-4">
+              Explore our services below, or contact us to discuss your
+              equipment, kitchen, and service needs.
             </p>
-          </div>
-        </div>
 
-        <!-- Card 3 -->
-        <div class="col-md-4" data-aos="fade-right">
-          <div
-            class="service-card card border-0 shadow-sm h-100 text-center p-4"
-          >
-            <img
-              src="img/service3.png"
-              class="card-img-top rounded mb-3"
-              alt="Preventive maintenance for commercial kitchen equipment"
-            />
-            <h2 class="fw-bold h5">Preventive Maintenance Plans</h2>
-            <p class="text-muted">
-              Scheduled preventive maintenance for commercial ovens, fryers,
-              grills, and other kitchen equipment to reduce breakdowns, extend
-              equipment life, and keep your kitchen compliant.
-            </p>
+            <nav
+              class="d-flex flex-wrap justify-content-center gap-2"
+              aria-label="Explore our services"
+            >
+              <a href="#hot-side-repair" class="btn btn-outline-primary">
+                Hot-Side Repair
+              </a>
+              <a href="#preventive-maintenance" class="btn btn-outline-primary">
+                Preventive Maintenance
+              </a>
+              <a href="#hood-cleaning" class="btn btn-outline-primary">
+                Vent-a-Hood Cleaning
+              </a>
+            </nav>
           </div>
         </div>
       </div>
-    </section>
+    </header>
+
+    <main>
+      <!-- Section 1: Hot-Side Repair-->
+      <section id="hot-side" class="service-section">
+        <div class="container">
+          <div class="row align-items-center g-5">
+            <!-- Image Column -->
+            <div
+              class="col-12 col-md-4 col-lg-3 text-center"
+              data-aos="fade-right"
+              data-aos-delay="200"
+            >
+              <img
+                src="img/service1.jpg"
+                alt="Commercial Kitchen Equipment Repair"
+                class="img-fluid service-image"
+              />
+            </div>
+            <!-- Content Column -->
+            <div class="col-12 col-md-8 col-lg-9" data-aos="fade-up">
+              <h2 id="hot-side-heading" class="fw-bold mb-3">
+                Hot-Side Equipment Repair
+              </h2>
+
+              <p class="lead">
+                When cooking equipent stops working properly, it can slow down
+                your entire kitchen.
+              </p>
+              <p>
+                We provide repair services for commercial ovens, fryers, ranges,
+                griddles, grills, and other hot-side cooking equipment. Whether
+                your equipment will not heat, struggles to maintain temperature,
+                or develops an ignition problem, contact us to discuss the
+                symptoms and arrange service.
+              </p>
+              <div class="row mt-4">
+                <div class="col-md-6">
+                  <ul class="list-unstyled">
+                    <li>
+                      <strong class="list-icon">✓</strong> Convection Ovens &
+                      Ranges
+                    </li>
+                    <li>
+                      <strong class="list-icon">✓</strong> Deep Fryers &
+                      Griddles
+                    </li>
+                    <li>
+                      <strong class="list-icon">✓</strong> Steam Tables &
+                      Warmers
+                    </li>
+                  </ul>
+                </div>
+                <div class="col-md-6">
+                  <ul class="list-unstyled">
+                    <li><strong class="list-icon">✓</strong> Combi-Ovens</li>
+                    <li>
+                      <strong class="list-icon">✓</strong> Broilers & Grills
+                    </li>
+                    <li>
+                      <strong class="list-icon">✓</strong> Calibration & Safety
+                      Checks
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <a href="contact.html" class="btn btn-primary btn-contact mt-3"
+                >Request Repair</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 2: Preventive Maintenance -->
+      <section id="maintenance" class="service-section">
+        <div class="container" data-aos="fade-left" data-aos-delay="200">
+          <div class="row align-items-center g-5">
+            <!-- Image Column (Order 2 on MD screens to move it right) -->
+            <div
+              class="col-12 col-md-4 col-lg-3 order-md-2 text-center"
+              data-aos="fade-left"
+            >
+              <img
+                src="img/service3.png"
+                alt="Commercial Kitchen Preventive Maintenance"
+                class="img-fluid service-image"
+              />
+            </div>
+            <!-- Content Column (Order 1 on MD screens to move it left) -->
+            <div class="col-12 col-md-8 col-lg-9 order-md-1" data-aos="fade-up">
+              <h2 id="maintenance-heading" class="fw-bold mb-3">
+                Preventive Maintenance
+              </h2>
+              <p class="lead">
+                Stop breakdowns before they happen with scheduled kitchen
+                inspections.
+              </p>
+              <p>
+                Regular maintenance extends the life of your appliances and
+                ensures they operate at peak efficiency. Our team performs deep
+                inspections, cleaning of critical components, and identifies
+                worn parts that are likely to fail, saving you from emergency
+                repair costs and downtime.
+              </p>
+
+              <div class="row mt-4">
+                <div class="col-md-6">
+                  <ul class="list-unstyled">
+                    <li>
+                      <strong class="list-icon">✓</strong> Quarterly Performance
+                      Audits
+                    </li>
+                    <li>
+                      <strong class="list-icon">✓</strong> Component Lubrication
+                      & Cleaning
+                    </li>
+                    <li>
+                      <strong class="list-icon">✓</strong> Electrical & Gas
+                      Connection Safety
+                    </li>
+                  </ul>
+                </div>
+                <div class="col-md-6">
+                  <ul class="list-unstyled">
+                    <li>
+                      <strong class="list-icon">✓</strong> Thermostat
+                      Calibration
+                    </li>
+                    <li>
+                      <strong class="list-icon">✓</strong> Door Seal & Gasket
+                      Inspection
+                    </li>
+                    <li>
+                      <strong class="list-icon">✓</strong> Detailed Condition
+                      Reports
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <a
+                href="contact.html"
+                class="btn btn-outline-primary btn-contact mt-3"
+                >Schedule Maintenance</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 3: Vent-a-Hood Cleaning -->
+      <section
+        id="hood-cleaning"
+        class="service-section"
+        aria-labelledby="hood-cleaning-heading"
+        data-aos="fade-right"
+        data-aos-delay="300"
+      >
+        <div class="container">
+          <div class="row">
+            <div class="col-lg-10 mx-auto">
+              <h2 id="hood-cleaning-heading" class="fw-bold mb-3">
+                Vent-a-Hood Cleaning
+              </h2>
+
+              <p class="lead">
+                Address grease buildup in one of the hardest-working areas of
+                your commercial kitchen.
+              </p>
+
+              <p>
+                Cooking produces grease and residue that accumulate on hood
+                surfaces and filters. Professional cleaning helps address that
+                buildup and supports a cleaner kitchen environment.
+              </p>
+
+              <p>
+                We provide Vent-a-Hood cleaning services. Contact us to discuss
+                your hood setup, its condition, and the cleaning work needed
+                before scheduling service.
+              </p>
+
+              <div class="row g-4 mt-2">
+                <div class="col-md-6">
+                  <h3 class="h5 fw-semibold">Tell Us About Your Setup</h3>
+                  <ul class="list-unstyled">
+                    <li>
+                      <strong class="list-icon">✓</strong>The size and number of
+                      kitchen hoods
+                    </li>
+                    <li>
+                      <strong class="list-icon">✓</strong>The cooking equipment
+                      beneath each hood
+                    </li>
+                    <li>
+                      <strong class="list-icon">✓</strong>Your typical cooking
+                      volume and operating hours
+                    </li>
+                    <li>
+                      <strong class="list-icon">✓</strong>When the hood was last
+                      professionally cleaned
+                    </li>
+                    <li>
+                      <strong class="list-icon">✓</strong>Any known buildup or
+                      access concerns
+                    </li>
+                  </ul>
+                </div>
+
+                <div class="col-md-6">
+                  <h3 class="h5 fw-semibold">Confirming the Cleaning Scope</h3>
+                  <p>
+                    Before work is scheduled, we will need to establish which
+                    surfaces and components are included. Hood canopy and filter
+                    cleaning should not be confused with cleaning an entire
+                    kitchen exhaust system.
+                  </p>
+                  <p>
+                    If you need ductwork or exhaust-fan cleaning, or specific
+                    documentation for an inspection, please mention those
+                    requirements when you contact us so availability and scope
+                    can be confirmed.
+                  </p>
+                </div>
+              </div>
+
+              <a href="contact.html" class="btn btn-primary mt-3">
+                Ask About Hood Cleaning
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Closing call to action -->
+      <section
+        class="py-5 bg-light border-top"
+        aria-labelledby="service-help-heading"
+      >
+        <div class="container text-center">
+          <h2 id="service-help-heading" class="h3 fw-bold mb-3">
+            Let’s Discuss Your Kitchen’s Service Needs
+          </h2>
+
+          <p class="mb-4">
+            Contact Marks Commercial Services LLC for commercial kitchen repair,
+            preventive maintenance, or hood cleaning in Central Arkansas.
+          </p>
+
+          <div class="d-flex flex-wrap justify-content-center gap-3">
+            <a href="contact.html" class="btn btn-primary"> Request Service </a>
+            <a href="tel:+15019439130" class="btn btn-outline-primary">
+              Call (501) 943-9130
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
 
     <footer>
       <div class="container">
-        <div class="footer-logo">
-          <div class="logo-icon">MCS</div>
-          <span>Marks Commercial Services LLC</span>
-        </div>
-
-        <p>
+        <p class="footer-logo">
           Reliable repair and maintenance for commercial food equipment across
           Arkansas
         </p>
@@ -174,6 +405,14 @@
         <div class="copyright mt-3">
           &copy; <span id="year"></span> Marks Commercial Services LLC. All
           rights reserved.
+        </div>
+        <div class="footer-logo">
+          <img
+            class="logo-icon"
+            src="favicon/logo-white.png"
+            alt="Marks Commercial Services LLC"
+          />
+          <span>Marks Commercial Services LLC</span>
         </div>
       </div>
     </footer>
@@ -190,9 +429,13 @@
     <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
     <script>
       AOS.init({
-        duration: 800,
+        duration: 700,
+        easing: "ease-out-cubic",
         once: true,
-        offset: 100,
+        offset: 60,
+        disable: function () {
+          return window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        },
       });
     </script>
 

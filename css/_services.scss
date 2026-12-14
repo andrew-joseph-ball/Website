@@ -56,3 +56,54 @@
     transform: rotate(0deg) scale(1.05);
   }
 }
+
+.service-section {
+  background: #fff;
+  padding: 60px 0;
+  margin-bottom: 5px; /* User requested 5px spacing */
+  border-bottom: 1px solid #eee;
+
+  .service-image {
+    display: block;
+    width: 100%;
+    max-width: 240px;
+    height: auto;
+    margin-inline: auto;
+    border-radius: 1rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  }
+
+  .list-icon {
+    color: #0d6efd;
+    margin-right: 10px;
+  }
+
+  .btn-contact {
+    display: inline-block;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 30px;
+    font-weight: 600;
+    border-radius: 50px;
+    text-align: center;
+  }
+}
+/* Smooth scroll adjustment for fixed headers if any */
+html {
+  scroll-behavior: smooth;
+}
+
+@media (max-width: 768px) {
+  .service-section {
+    padding: 40px 0;
+  }
+  .service-image {
+    margin-bottom: 20px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
